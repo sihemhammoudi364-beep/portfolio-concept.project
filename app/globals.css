@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #0a0a18;
+  --color-navy-900: #0f0f1e;
+  --color-navy-800: #1a1a2e;
+  --color-navy-700: #16213e;
+  --color-magenta: #ff1493;
+  --color-magenta-dark: #cc1077;
+  --color-purple: #8b5cf6;
+  --color-purple-light: #a78bfa;
+  --color-lavender: #f5f3ff;
+  --color-muted: #9ca3af;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-navy-900);
+    color: white;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-magenta);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .text-magenta {
+    color: var(--color-magenta);
+  }
+
+  .text-muted {
+    color: var(--color-muted);
+  }
+
+  .bg-navy-950 {
+    background-color: var(--color-navy-950);
+  }
+
+  .bg-navy-900 {
+    background-color: var(--color-navy-900);
+  }
+
+  .bg-navy-800 {
+    background-color: var(--color-navy-800);
+  }
+
+  .bg-magenta {
+    background-color: var(--color-magenta);
+  }
+
+  .border-magenta {
+    border-color: var(--color-magenta);
+  }
+
+  .glow-magenta {
+    box-shadow: 0 0 30px rgba(255, 20, 147, 0.4), 0 0 60px rgba(255, 20, 147, 0.15);
+  }
+
+  .glow-purple {
+    box-shadow: 0 0 30px rgba(139, 92, 246, 0.4), 0 0 60px rgba(139, 92, 246, 0.15);
+  }
+}
